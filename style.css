@@ -1,0 +1,13 @@
+body{
+    font-family: Verdana;
+    text-align: center;
+    background-color: rgba(151, 229, 231, 0.39);
+}
+#myButton{
+    font-size: 3em;
+    padding: 5px 25px;
+    border-radius: 10px;
+}
+.labels{
+    font-size: 3em;
+}
